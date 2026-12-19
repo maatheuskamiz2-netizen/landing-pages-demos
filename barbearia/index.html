@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barbearia [NOME] | Corte, Barba e Estilo | [NOME DA BARBEARIA]</title>
+<meta name="description" content="Corte de cabelo, barba e estilo na [NOME DA BARBEARIA]. Agende seu horário online.">
+<style>
+  :root {
+    --primary: #1c1c1c;
+    --primary-dark: #000000;
+    --accent: #c9a227;
+    --bg: #f7f5f0;
+    --ink: #222222;
+    --card: #ffffff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  header { background: var(--primary); color: #fff; padding: 16px 0; }
+  header .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  .logo { font-size: 1.4rem; font-weight: 800; }
+  .logo span { color: var(--accent); }
+  .top-cta { background: var(--accent); color: #1a1a1a; padding: 10px 20px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: .95rem; }
+  .hero { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: #fff; text-align: center; padding: 70px 20px 80px; }
+  .hero .badge { display: inline-block; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); padding: 6px 16px; border-radius: 999px; font-size: .85rem; margin-bottom: 18px; }
+  .hero h1 { font-size: 2.4rem; line-height: 1.15; max-width: 760px; margin: 0 auto 16px; }
+  .hero p { font-size: 1.15rem; opacity: .92; max-width: 640px; margin: 0 auto 28px; }
+  .btn { display: inline-block; background: var(--accent); color: #1a1a1a; padding: 16px 34px; border-radius: 999px; text-decoration: none; font-weight: 800; font-size: 1.1rem; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+  .btn:hover { transform: translateY(-2px); }
+  .hero .proof { margin-top: 18px; font-size: .9rem; opacity: .85; }
+  section { padding: 60px 0; }
+  h2 { text-align: center; font-size: 1.9rem; margin-bottom: 8px; color: var(--primary); }
+  .subtitle { text-align: center; max-width: 640px; margin: 0 auto 36px; opacity: .8; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .card { background: var(--card); border-radius: 16px; padding: 26px; box-shadow: 0 4px 16px rgba(0,0,0,.07); }
+  .card .icon { font-size: 2rem; margin-bottom: 10px; }
+  .card h3 { margin-bottom: 8px; color: var(--primary); }
+  .card p { font-size: .95rem; opacity: .85; }
+  .card .price-tag { font-size: 1.5rem; font-weight: 800; color: var(--primary); margin: 10px 0 4px; }
+  .card ul { list-style: none; font-size: .95rem; }
+  .card ul li { padding: 4px 0; }
+  .card ul li::before { content: "✓ "; color: var(--primary); font-weight: 800; }
+  .card.featured { border: 3px solid var(--accent); position: relative; }
+  .card.featured::before { content: "MAIS ESCOLHIDO"; position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--accent); color: #1a1a1a; font-size: .75rem; font-weight: 800; padding: 4px 14px; border-radius: 999px; }
+  .quote { font-style: italic; }
+  .quote footer { background: none; color: inherit; padding: 12px 0 0; font-style: normal; font-weight: 700; font-size: .9rem; }
+  .stars { color: #f5a623; letter-spacing: 2px; margin-bottom: 8px; }
+  .faq details { background: var(--card); border-radius: 12px; padding: 18px 22px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.05); }
+  .faq summary { font-weight: 700; cursor: pointer; color: var(--primary); }
+  .faq p { margin-top: 10px; font-size: .95rem; }
+  .final-cta { background: var(--primary); color: #fff; text-align: center; padding: 60px 20px; }
+  .final-cta h2 { color: #fff; }
+  .final-cta p { margin-bottom: 24px; opacity: .9; }
+  footer { background: #1a1a1a; color: #bbb; text-align: center; padding: 30px 20px; font-size: .9rem; }
+  footer a { color: #fff; }
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 1.8rem; }
+    .hero p { font-size: 1rem; }
+    h2 { font-size: 1.5rem; }
+    section { padding: 44px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo">✂️ [NOME DA BARBEARIA]</div>
+    <a class="top-cta" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank">💬 Agendar horário</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="badge">💈 Tradição e estilo desde [ANO]</span>
+    <h1>Corte afiado, barba alinhada, estilo de respeito</h1>
+    <p>Barbearia clássica com barbeiros experientes, cerveja gelada e aquele papo bom. Saia daqui renovado.</p>
+    <a class="btn" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank">✂️ Agendar meu horário</a>
+    <p class="proof">⭐ 5,0/5 — mais de 800 avaliações no Google</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Por que cortar aqui?</h2>
+    <p class="subtitle">Não é só um corte. É uma experiência.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">💈</div>
+        <h3>Barbeiros experientes</h3>
+        <p>Time com anos de estrada e especialização em clássico e moderno.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🍺</div>
+        <h3>Cerveja gelada</h3>
+        <p>Enquanto espera, uma gelada por conta da casa.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⏱️</div>
+        <h3>Horário marcado</h3>
+        <p>Nada de ficar 2 horas esperando. Seu horário é seu.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🎮</div>
+        <h3>Ambiente completo</h3>
+        <p>Sinuca, videogame e boa música enquanto você espera.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Nossos serviços</h2>
+    <p class="subtitle">Preço fechado, sem surpresa.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">💇</div>
+        <h3>Corte Social</h3>
+        <p>R$ 35 — Clássico, degradê ou tesoura, do jeito que você gosta.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧔</div>
+        <h3>Barba Terapia</h3>
+        <p>R$ 30 — Toalha quente, navalha e finalização com balm.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🔥</div>
+        <h3>Corte + Barba</h3>
+        <p>R$ 55 — O combo completo para sair renovado.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🎨</div>
+        <h3>Pigmentação</h3>
+        <p>R$ 20 — Acabamento perfeito na barba e no cabelo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>O que dizem nossos clientes</h2>
+    <p class="subtitle">Histórias reais de quem já passou por aqui.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Melhor barbearia que já fui. O barbeiro entendeu exatamente o corte que eu queria."</p>
+        <footer>— Rafael M.</footer>
+      </div>
+      <div class="card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Ambiente top, cerveja gelada e o corte sempre impecável. Virei cliente fiel."</p>
+        <footer>— Thiago A.</footer>
+      </div>
+      <div class="card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Levei meu filho para o primeiro corte dele. Paciência e carinho que não tem preço."</p>
+        <footer>— Diego F.</footer>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section style="background: rgba(0,0,0,.03);">
+  <div class="container">
+    <h2>Planos mensais</h2>
+    <p class="subtitle">Para quem corta toda semana e quer economizar.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Avulso</h3>
+        <div class="price-tag">R$ 35/corte</div>
+        <ul>
+        <li>Corte social ou degradê</li>
+        <li>Lavagem incluída</li>
+        <li>Sem fidelidade</li>
+        </ul>
+      </div>
+      <div class="card featured">
+        <h3>Mensal Ilimitado</h3>
+        <div class="price-tag">R$ 99/mês</div>
+        <ul>
+        <li>Cortes ilimitados</li>
+        <li>Barba incluída 1x por semana</li>
+        <li>Prioridade na agenda</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Corte + Barba VIP</h3>
+        <div class="price-tag">R$ 149/mês</div>
+        <ul>
+        <li>Tudo do Mensal</li>
+        <li>Barba terapia semanal</li>
+        <li>Produtos de finalização</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="faq">
+  <div class="container">
+    <h2>Perguntas frequentes</h2>
+    <p class="subtitle">Tirou a dúvida? Se não, chama no WhatsApp.</p>
+    <details>
+      <summary>Preciso agendar ou posso chegar direto?</summary>
+      <p>Recomendamos agendar pelo WhatsApp para garantir seu horário, mas atendemos por ordem de chegada quando há vaga.</p>
+    </details>
+    <details>
+      <summary>Vocês atendem criança?</summary>
+      <p>Sim! Temos cadeirinha e paciência de sobra para o primeiro corte dos pequenos.</p>
+    </details>
+    <details>
+      <summary>Quais formas de pagamento?</summary>
+      <p>Pix, cartão de crédito e débito, e dinheiro.</p>
+    </details>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="container">
+    <h2>Bora dar aquele trato no visual?</h2>
+    <p>Escolha o horário e chegue no estilo.</p>
+    <a class="btn" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank">✂️ Agendar meu horário</a>
+  </div>
+</section>
+
+<footer>
+  <p><strong>[NOME DA BARBEARIA]</strong> — [ENDEREÇO DA BARBEARIA]</p>
+  <p>📞 (11) 99999-9999 &nbsp;•&nbsp; 📧 contato@[suabarbearia].com.br &nbsp;•&nbsp; 📍 [CIDADE] – [UF]</p>
+  <p>Atendimento: Terça a sábado, 9h às 20h</p>
+  <p style="margin-top:10px; font-size:.8rem;">© 2026 [NOME DA BARBEARIA]. Todos os direitos reservados. &nbsp;•&nbsp; <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank">Fale no WhatsApp</a></p>
+  <!-- ✏️ EDITE AQUI: troque o número do WhatsApp no link acima. Procure por "wa.me" neste arquivo e substitua pelo seu número com DDD, ex.: wa.me/5511999999999 -->
+</footer>
+
+</body>
+</html>

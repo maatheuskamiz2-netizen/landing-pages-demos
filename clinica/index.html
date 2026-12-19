@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica [NOME DA CLÍNICA] | Consultas e Exames | [NOME DA CLÍNICA]</title>
+<meta name="description" content="Agende sua consulta na [NOME DA CLÍNICA]. Atendimento humanizado, equipe especializada e horários flexíveis.">
+<style>
+  :root {
+    --primary: #0d7377;
+    --primary-dark: #095457;
+    --accent: #ffb703;
+    --bg: #f4fbfb;
+    --ink: #1f2a2a;
+    --card: #ffffff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  header { background: var(--primary); color: #fff; padding: 16px 0; }
+  header .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  .logo { font-size: 1.4rem; font-weight: 800; }
+  .logo span { color: var(--accent); }
+  .top-cta { background: var(--accent); color: #1a1a1a; padding: 10px 20px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: .95rem; }
+  .hero { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: #fff; text-align: center; padding: 70px 20px 80px; }
+  .hero .badge { display: inline-block; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); padding: 6px 16px; border-radius: 999px; font-size: .85rem; margin-bottom: 18px; }
+  .hero h1 { font-size: 2.4rem; line-height: 1.15; max-width: 760px; margin: 0 auto 16px; }
+  .hero p { font-size: 1.15rem; opacity: .92; max-width: 640px; margin: 0 auto 28px; }
+  .btn { display: inline-block; background: var(--accent); color: #1a1a1a; padding: 16px 34px; border-radius: 999px; text-decoration: none; font-weight: 800; font-size: 1.1rem; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+  .btn:hover { transform: translateY(-2px); }
+  .hero .proof { margin-top: 18px; font-size: .9rem; opacity: .85; }
+  section { padding: 60px 0; }
+  h2 { text-align: center; font-size: 1.9rem; margin-bottom: 8px; color: var(--primary); }
+  .subtitle { text-align: center; max-width: 640px; margin: 0 auto 36px; opacity: .8; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .card { background: var(--card); border-radius: 16px; padding: 26px; box-shadow: 0 4px 16px rgba(0,0,0,.07); }
+  .card .icon { font-size: 2rem; margin-bottom: 10px; }
+  .card h3 { margin-bottom: 8px; color: var(--primary); }
+  .card p { font-size: .95rem; opacity: .85; }
+  .card .price-tag { font-size: 1.5rem; font-weight: 800; color: var(--primary); margin: 10px 0 4px; }
+  .card ul { list-style: none; font-size: .95rem; }
+  .card ul li { padding: 4px 0; }
+  .card ul li::before { content: "✓ "; color: var(--primary); font-weight: 800; }
+  .card.featured { border: 3px solid var(--accent); position: relative; }
+  .card.featured::before { content: "MAIS ESCOLHIDO"; position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--accent); color: #1a1a1a; font-size: .75rem; font-weight: 800; padding: 4px 14px; border-radius: 999px; }
+  .quote { font-style: italic; }
+  .quote footer { background: none; color: inherit; padding: 12px 0 0; font-style: normal; font-weight: 700; font-size: .9rem; }
+  .stars { color: #f5a623; letter-spacing: 2px; margin-bottom: 8px; }
+  .faq details { background: var(--card); border-radius: 12px; padding: 18px 22px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.05); }
+  .faq summary { font-weight: 700; cursor: pointer; color: var(--primary); }
+  .faq p { margin-top: 10px; font-size: .95rem; }
+  .final-cta { background: var(--primary); color: #fff; text-align: center; padding: 60px 20px; }
+  .final-cta h2 { color: #fff; }
+  .final-cta p { margin-bottom: 24px; opacity: .9; }
+  footer { background: #1a1a1a; color: #bbb; text-align: center; padding: 30px 20px; font-size: .9rem; }
+  footer a { color: #fff; }
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 1.8rem; }
+    .hero p { font-size: 1rem; }
+    h2 { font-size: 1.5rem; }
+    section { padding: 44px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo">[NOME DA CLÍNICA] <span>+</span></div>
+    <a class="top-cta" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank">💬 Agendar consulta</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="badge">🏥 Atendimento humanizado em [CIDADE]</span>
+    <h1>Sua saúde em boas mãos, com atendimento de verdade</h1>
+    <p>Consultas, exames e acompanhamento com uma equipe que escuta você. Agende em menos de 1 minuto pelo WhatsApp.</p>
+    <a class="btn" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank">📅 Agendar minha consulta</a>
+    <p class="proof">⭐ 4,9/5 — mais de 1.200 pacientes atendidos</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Por que escolher a [NOME DA CLÍNICA]?</h2>
+    <p class="subtitle">Cuidamos de você do primeiro contato até o retorno.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🩺</div>
+        <h3>Equipe especializada</h3>
+        <p>Médicos e profissionais com anos de experiência e atualização constante.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⏰</div>
+        <h3>Agendamento rápido</h3>
+        <p>Marque sua consulta pelo WhatsApp sem fila e sem burocracia.</p>
+      </div>
+      <div class="card">
+        <div class="icon">💙</div>
+        <h3>Atendimento humanizado</h3>
+        <p>Aqui você é tratado pelo nome, não pelo número da senha.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📋</div>
+        <h3>Exames no mesmo lugar</h3>
+        <p>Consultas e exames reunidos para você resolver tudo em uma visita.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Nossas especialidades</h2>
+    <p class="subtitle">Conheça as áreas em que atuamos.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">👨‍⚕️</div>
+        <h3>Clínica Geral</h3>
+        <p>Avaliação completa, check-up e acompanhamento da sua saúde.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧒</div>
+        <h3>Pediatria</h3>
+        <p>Cuidado carinhoso para os pequenos, do nascimento à adolescência.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🦷</div>
+        <h3>Odontologia</h3>
+        <p>Limpeza, restaurações, clareamento e aparelhos.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧠</div>
+        <h3>Psicologia</h3>
+        <p>Acolhimento e terapia para cuidar também da mente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>O que dizem nossos clientes</h2>
+    <p class="subtitle">Histórias reais de quem já passou por aqui.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Fui atendida no mesmo dia e o médico explicou tudo com calma. Nunca tinha me sentido tão bem cuidada."</p>
+        <footer>— Mariana S., 34 anos</footer>
+      </div>
+      <div class="card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Marquei pelo WhatsApp em 2 minutos. Recepção ótima, consulta no horário e preço justo."</p>
+        <footer>— Carlos H., 52 anos</footer>
+      </div>
+      <div class="card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Levo meu filho aqui desde bebê. A pediatra é maravilhosa e ele adora ir."</p>
+        <footer>— Fernanda L., mãe do Pedro</footer>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section style="background: rgba(0,0,0,.03);">
+  <div class="container">
+    <h2>Nossos planos de consulta</h2>
+    <p class="subtitle">Valores transparentes, sem surpresa na hora de pagar.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Consulta Avulsa</h3>
+        <div class="price-tag">R$ 150</div>
+        <ul>
+        <li>Consulta de 40 minutos</li>
+        <li>Retorno em até 15 dias</li>
+        <li>Receituário e atestados</li>
+        </ul>
+      </div>
+      <div class="card featured">
+        <h3>Check-up Completo</h3>
+        <div class="price-tag">R$ 290</div>
+        <ul>
+        <li>Consulta + exames básicos</li>
+        <li>Avaliação de rotina anual</li>
+        <li>Relatório completo de saúde</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Plano Família</h3>
+        <div class="price-tag">R$ 390/mês</div>
+        <ul>
+        <li>Até 4 pessoas da família</li>
+        <li>Consultas ilimitadas</li>
+        <li>Desconto em exames</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="faq">
+  <div class="container">
+    <h2>Perguntas frequentes</h2>
+    <p class="subtitle">Tirou a dúvida? Se não, chama no WhatsApp.</p>
+    <details>
+      <summary>Preciso de encaminhamento para agendar?</summary>
+      <p>Não. Você agenda direto pelo WhatsApp, sem pedido médico e sem burocracia.</p>
+    </details>
+    <details>
+      <summary>Vocês atendem convênio?</summary>
+      <p>Atendemos os principais convênios da região e também particular. Pergunte no WhatsApp se o seu é aceito.</p>
+    </details>
+    <details>
+      <summary>Posso remarcar minha consulta?</summary>
+      <p>Sim, sem custo, até 3 horas antes do horário marcado. É só avisar no WhatsApp.</p>
+    </details>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="container">
+    <h2>Pronto para cuidar da sua saúde?</h2>
+    <p>Agende agora e receba a confirmação em minutos.</p>
+    <a class="btn" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank">📅 Agendar minha consulta</a>
+  </div>
+</section>
+
+<footer>
+  <p><strong>[NOME DA CLÍNICA]</strong> — [ENDEREÇO DA CLÍNICA]</p>
+  <p>📞 (11) 99999-9999 &nbsp;•&nbsp; 📧 contato@[suaclinica].com.br &nbsp;•&nbsp; 📍 [CIDADE] – [UF]</p>
+  <p>Atendimento: Segunda a sexta, 8h às 18h • Sábado, 8h às 12h</p>
+  <p style="margin-top:10px; font-size:.8rem;">© 2026 [NOME DA CLÍNICA]. Todos os direitos reservados. &nbsp;•&nbsp; <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank">Fale no WhatsApp</a></p>
+  <!-- ✏️ EDITE AQUI: troque o número do WhatsApp no link acima. Procure por "wa.me" neste arquivo e substitua pelo seu número com DDD, ex.: wa.me/5511999999999 -->
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[SEU NOME] | Personal Trainer | [SEU NOME] — Personal Trainer</title>
+<meta name="description" content="Treino personalizado com [SEU NOME], personal trainer em [CIDADE]. Resultados de verdade, no seu ritmo.">
+<style>
+  :root {
+    --primary: #e63946;
+    --primary-dark: #b71f2b;
+    --accent: #ffd60a;
+    --bg: #fff8f8;
+    --ink: #241f1f;
+    --card: #ffffff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  header { background: var(--primary); color: #fff; padding: 16px 0; }
+  header .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  .logo { font-size: 1.4rem; font-weight: 800; }
+  .logo span { color: var(--accent); }
+  .top-cta { background: var(--accent); color: #1a1a1a; padding: 10px 20px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: .95rem; }
+  .hero { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: #fff; text-align: center; padding: 70px 20px 80px; }
+  .hero .badge { display: inline-block; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); padding: 6px 16px; border-radius: 999px; font-size: .85rem; margin-bottom: 18px; }
+  .hero h1 { font-size: 2.4rem; line-height: 1.15; max-width: 760px; margin: 0 auto 16px; }
+  .hero p { font-size: 1.15rem; opacity: .92; max-width: 640px; margin: 0 auto 28px; }
+  .btn { display: inline-block; background: var(--accent); color: #1a1a1a; padding: 16px 34px; border-radius: 999px; text-decoration: none; font-weight: 800; font-size: 1.1rem; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+  .btn:hover { transform: translateY(-2px); }
+  .hero .proof { margin-top: 18px; font-size: .9rem; opacity: .85; }
+  section { padding: 60px 0; }
+  h2 { text-align: center; font-size: 1.9rem; margin-bottom: 8px; color: var(--primary); }
+  .subtitle { text-align: center; max-width: 640px; margin: 0 auto 36px; opacity: .8; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .card { background: var(--card); border-radius: 16px; padding: 26px; box-shadow: 0 4px 16px rgba(0,0,0,.07); }
+  .card .icon { font-size: 2rem; margin-bottom: 10px; }
+  .card h3 { margin-bottom: 8px; color: var(--primary); }
+  .card p { font-size: .95rem; opacity: .85; }
+  .card .price-tag { font-size: 1.5rem; font-weight: 800; color: var(--primary); margin: 10px 0 4px; }
+  .card ul { list-style: none; font-size: .95rem; }
+  .card ul li { padding: 4px 0; }
+  .card ul li::before { content: "✓ "; color: var(--primary); font-weight: 800; }
+  .card.featured { border: 3px solid var(--accent); position: relative; }
+  .card.featured::before { content: "MAIS ESCOLHIDO"; position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--accent); color: #1a1a1a; font-size: .75rem; font-weight: 800; padding: 4px 14px; border-radius: 999px; }
+  .quote { font-style: italic; }
+  .quote footer { background: none; color: inherit; padding: 12px 0 0; font-style: normal; font-weight: 700; font-size: .9rem; }
+  .stars { color: #f5a623; letter-spacing: 2px; margin-bottom: 8px; }
+  .faq details { background: var(--card); border-radius: 12px; padding: 18px 22px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.05); }
+  .faq summary { font-weight: 700; cursor: pointer; color: var(--primary); }
+  .faq p { margin-top: 10px; font-size: .95rem; }
+  .final-cta { background: var(--primary); color: #fff; text-align: center; padding: 60px 20px; }
+  .final-cta h2 { color: #fff; }
+  .final-cta p { margin-bottom: 24px; opacity: .9; }
+  footer { background: #1a1a1a; color: #bbb; text-align: center; padding: 30px 20px; font-size: .9rem; }
+  footer a { color: #fff; }
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 1.8rem; }
+    .hero p { font-size: 1rem; }
+    h2 { font-size: 1.5rem; }
+    section { padding: 44px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo">💪 [SEU NOME]</div>
+    <a class="top-cta" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank">💬 Quero treinar</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="badge">🏋️ Treino personalizado • [CIDADE]</span>
+    <h1>Seu corpo muda quando o treino é feito para você</h1>
+    <p>Nada de treino genérico de aplicativo. Aqui cada sessão é montada para o seu objetivo, seu corpo e sua rotina.</p>
+    <a class="btn" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank">🔥 Quero começar agora</a>
+    <p class="proof">⭐ 5,0/5 — +120 alunos transformados</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Por que treinar comigo?</h2>
+    <p class="subtitle">Método, acompanhamento e resultado medido.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🎯</div>
+        <h3>Treino 100% personalizado</h3>
+        <p>Montado após avaliação física completa e dos seus objetivos.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>Resultados medidos</h3>
+        <p>Avaliação mensal com fotos e medidas para ver a evolução.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🥗</div>
+        <h3>Orientação alimentar</h3>
+        <p>Guia prático de alimentação, sem dieta maluca.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📱</div>
+        <h3>Suporte no WhatsApp</h3>
+        <p>Tira dúvidas e ajusta o treino entre as sessões.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Como funciona</h2>
+    <p class="subtitle">Simples, direto e sem enrolação.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">📝</div>
+        <h3>1. Avaliação</h3>
+        <p>Primeira sessão gratuita para conhecer seu corpo e seus objetivos.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🗓️</div>
+        <h3>2. Plano de treino</h3>
+        <p>Fichas semanais montadas para você, com progressão.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🏋️</div>
+        <h3>3. Acompanhamento</h3>
+        <p>Sessões presenciais ou online, com correção de execução.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📈</div>
+        <h3>4. Evolução</h3>
+        <p>Reavaliação mensal e ajuste do plano conforme você evolui.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>O que dizem nossos clientes</h2>
+    <p class="subtitle">Histórias reais de quem já passou por aqui.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Perdi 12 kg em 5 meses e nunca tinha conseguido manter uma rotina. O acompanhamento faz toda a diferença."</p>
+        <footer>— Juliana R., 29 anos</footer>
+      </div>
+      <div class="card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Treino online com ele e evolui mais do que em 2 anos de academia sozinho."</p>
+        <footer>— Marcos T., 41 anos</footer>
+      </div>
+      <div class="card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Depois dos 50 achei que era tarde. Hoje levanto peso e me sinto 10 anos mais jovem."</p>
+        <footer>— Antônio C., 57 anos</footer>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section style="background: rgba(0,0,0,.03);">
+  <div class="container">
+    <h2>Planos de treino</h2>
+    <p class="subtitle">Escolha o formato ideal para você.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Online</h3>
+        <div class="price-tag">R$ 149/mês</div>
+        <ul>
+        <li>Treino montado p/ você</li>
+        <li>Vídeos de execução</li>
+        <li>Suporte no WhatsApp</li>
+        </ul>
+      </div>
+      <div class="card featured">
+        <h3>Presencial 2x/semana</h3>
+        <div class="price-tag">R$ 397/mês</div>
+        <ul>
+        <li>2 sessões por semana</li>
+        <li>Avaliação física mensal</li>
+        <li>Guia alimentar incluso</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Presencial 3x/semana</h3>
+        <div class="price-tag">R$ 547/mês</div>
+        <ul>
+        <li>3 sessões por semana</li>
+        <li>Tudo do plano 2x</li>
+        <li>Acompanhamento nutricional</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="faq">
+  <div class="container">
+    <h2>Perguntas frequentes</h2>
+    <p class="subtitle">Tirou a dúvida? Se não, chama no WhatsApp.</p>
+    <details>
+      <summary>Nunca treinei. Posso começar?</summary>
+      <p>Claro! A maioria dos meus alunos começou do zero. O plano é feito para o seu nível.</p>
+    </details>
+    <details>
+      <summary>O treino é presencial ou online?</summary>
+      <p>Os dois. Presencial em [CIDADE] e online para qualquer lugar do Brasil.</p>
+    </details>
+    <details>
+      <summary>E se eu tiver lesão ou limitação?</summary>
+      <p>O treino é adaptado. Trabalho com avaliação prévia e, se preciso, em conjunto com seu médico ou fisio.</p>
+    </details>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="container">
+    <h2>A primeira avaliação é gratuita</h2>
+    <p>Sem compromisso. Vamos conversar sobre o seu objetivo.</p>
+    <a class="btn" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank">🔥 Quero começar agora</a>
+  </div>
+</section>
+
+<footer>
+  <p><strong>[SEU NOME] — Personal Trainer</strong> — [ENDEREÇO / ACADEMIA PARCEIRA]</p>
+  <p>📞 (11) 99999-9999 &nbsp;•&nbsp; 📧 contato@[seunome].com.br &nbsp;•&nbsp; 📍 [CIDADE] – [UF]</p>
+  <p>Atendimento: Segunda a sábado, 6h às 21h</p>
+  <p style="margin-top:10px; font-size:.8rem;">© 2026 [SEU NOME] — Personal Trainer. Todos os direitos reservados. &nbsp;•&nbsp; <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank">Fale no WhatsApp</a></p>
+  <!-- ✏️ EDITE AQUI: troque o número do WhatsApp no link acima. Procure por "wa.me" neste arquivo e substitua pelo seu número com DDD, ex.: wa.me/5511999999999 -->
+</footer>
+
+</body>
+</html>
